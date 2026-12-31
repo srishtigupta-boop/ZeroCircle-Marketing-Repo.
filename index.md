@@ -24,7 +24,6 @@ Everything in this repo as pages you can read and move between. Use the menu on 
 ## Original files
 
 - [Zero Circle LinkedIn playbook with ICPs (31 Dec), Word](Zero%20Circle%20LinkedIn%20playbook%20with%20ICPs%20%2831%20Dec%29.docx)
-- [Zero Circle LinkedIn playbook with ICPs (31 Dec), Markdown](Zero%20Circle%20LinkedIn%20playbook%20with%20ICPs%20%2831%20Dec%29.md)
 - [Zero Circle LinkedIn strategy for Hemanth, PDF](Zero%20Circle%20LinkedIn%20strategy%20for%20Hemanth.pdf)
 - [Zero Circle Radar for Hemanth, week of 30 Dec, PDF](Zero%20Circle%20Radar%20for%20Hemanth%20-%20week%20of%2030%20Dec.pdf)
 - [WEST x Zero Circle, US outreach strategy (12 slides), PowerPoint](WEST%20x%20Zero%20Circle%20-%20US%20outreach%20strategy%20%2812%20slides%29.pptx)

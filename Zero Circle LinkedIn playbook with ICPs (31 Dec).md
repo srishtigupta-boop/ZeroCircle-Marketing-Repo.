@@ -12,6 +12,7 @@ Version 2, 31 December 2026. Written so that Srishti or Devanshi can give this o
 **How to read the labels:** *Agreed* = decided by Hemanth or by us. *Proposed* = our recommendation, not yet confirmed. *Checked* = seen on LinkedIn or in the source on the date given. Anything older than a month must be checked again before use.
 
 ## 0. Rules Claude must follow
+
 1. Draft only. Never post, comment, like, follow, connect or message. A person does every one of these.
 2. Read LinkedIn slowly from a signed-in Chrome. Bulk checks get blocked, and the account used carries the risk.
 3. Check every name, role, date, number and link at its source. If it cannot be checked, leave it out or say so.
@@ -23,10 +24,12 @@ Version 2, 31 December 2026. Written so that Srishti or Devanshi can give this o
 **The goal.** LinkedIn should start conversations with project owners, lenders and partners, and in time bring project files to Zero Circle. Likes come second.
 
 **The two halves (agreed as the approach on the 29 December call).**
+
 - *Thought leadership:* decide what each person is known for, so the four accounts build one story from four sides.
 - *Engagement:* find the conversations and people that matter, and help Hemanth join them. Engaging matters as much as posting.
 
 **The thinking behind it, step by step.**
+
 1. Hemanth already saves thousands of posts. That is the best evidence of what Hemanth reads and cares about, so we started there.
 2. Saved posts are not enough. We add our own view of the industry, our research on who lends to and builds these projects, and the positioning work done for the website.
 3. A popular author is not a reason to engage. We engage only where **our customers are in the audience** or where the person is one.
@@ -35,6 +38,7 @@ Version 2, 31 December 2026. Written so that Srishti or Devanshi can give this o
 6. A weekly newsletter turns the research into 15 minutes of action for Hemanth.
 
 **What we learned from checking it.**
+
 - On popular posts, commenters were mostly engineers, consultants, vendors and founders. Few were lenders or owners.
 - Of 8 target lenders and developers checked on 30 December, only 2 had posted in the past month.
 - So commenting alone will not reach customers. **Half the weekly effort goes to personal notes to named people.** This is why the newsletter has connections and prospects, and not only comments.
@@ -48,6 +52,7 @@ Version 2, 31 December 2026. Written so that Srishti or Devanshi can give this o
 **Website line (Hemanth chose Option B).** "Reinventing how energy projects access capital and create value." The supporting sentence and button were not settled on the last call, so do not quote them as final.
 
 **Why owners stall (our research, 15 December).** Use these as the source of post and comment ideas.
+
 1. The project is too small for a lender, because review costs are fixed.
 2. No track record, so the price of money is higher.
 3. The customer who buys the power has no credit rating.
@@ -58,6 +63,7 @@ Version 2, 31 December 2026. Written so that Srishti or Devanshi can give this o
 Also heard: owners must put in 10 to 30% themselves, early development money has dried up, and tax credit investors are hard to reach. Check any figure before using it. Confirm with Hemanth which of these Zero Circle actually solves.
 
 **Words.**
+
 - Say "clean energy" and "resilience". Do not say "climate mitigation".
 - Say "projects we help get financed". Never "projects we fund".
 - Simple words. A story or a real case beats a news summary.
@@ -65,6 +71,7 @@ Also heard: owners must put in 10 to 30% themselves, early development money has
 - Do not name a client, bank or deal without written permission.
 
 ## 3. Themes, and why each one
+
 | Theme | Why it is on the list | Search words | Who leads |
 | --- | --- | --- | --- |
 | Getting projects ready for money (lead) | It is the work Zero Circle does, and few saved posts talk about mid-size projects | bankable project, project finance, term sheet solar, missing middle, lender readiness, C-PACE | Hemanth |
@@ -76,6 +83,7 @@ Also heard: owners must put in 10 to 30% themselves, early development money has
 **Left out (proposed, check with Hemanth):** ESG ratings and carbon credits fit Asurefy, Hemanth's other company. AI tips and fundraising hacks help Hemanth as a founder but are not brand subjects.
 
 **Evidence from the saved posts** (5,081 posts, January 2023 to December 2026, keyword count on opening lines, so read it as direction).
+
 | Subject | All years | Since June 2026 |
 | --- | --- | --- |
 | Carbon and ESG | 41% | 25% |
@@ -86,11 +94,13 @@ Also heard: owners must put in 10 to 30% themselves, early development money has
 | Resilience | 2% | 4% |
 
 ## 4. Projects we care about
+
 - **Energy:** commercial and community solar, storage, small hydro, waste to energy, portfolios of many small assets.
 - **Resilience:** water, flood control, stormwater, and projects that protect communities.
 - **Size:** small and mid-size projects that big funds skip. The exact deal range is not yet confirmed.
 
 ## 5. Who we want (ICP) and why
+
 | Group | Who | Why them | Signal that says "act now" |
 | --- | --- | --- | --- |
 | Project owners and developers | Mid-market and small developers, developer-owners, schools, cities and counties | They have the project and need readiness and capital | A project waiting on money, a new pipeline, a state grant, hiring a finance lead, a post asking about financing |
@@ -101,6 +111,7 @@ Also heard: owners must put in 10 to 30% themselves, early development money has
 | Route to many owners | EPC firms and resilience engineers | One firm serves many owners | A programme or project win |
 
 ### The ICPs as first identified (our proposal of 14 December)
+
 | Persona | Who | What they want | Examples |
 | --- | --- | --- | --- |
 | Owner 1: small developer CEO or CFO | Runs a 3 to 50 person developer | Lenders who fund small or multi-site projects, fast | Christopher Ihler, Greg Weisman, Prad Nadakuduty |
@@ -113,6 +124,7 @@ Also heard: owners must put in 10 to 30% themselves, early development money has
 | Amplifiers | People who already share Hemanth's posts | Good content to share | Victoria Salinas, Kerry Duggan, Robert Politzer, Daniel Perry |
 
 **LinkedIn profiles for the examples above**
+
 | Name | Link |
 | --- | --- |
 | Christopher Ihler | linkedin.com/in/cihler |
@@ -136,6 +148,7 @@ What changed since then: partners and suppliers (installers, then distributors) 
 
 ### The first pillars, in Hemanth's own words (14 December, earlier version)
 The themes in section 3 and the voices in section 6 are newer. Keep these as post ideas.
+
 | Pillar | Hemanth's words | Post ideas |
 | --- | --- | --- |
 | Closed beats "brought to market" | "Close is the single biggest success measure." | How many deals closed (hold until the first close) |
@@ -145,6 +158,7 @@ The themes in section 3 and the voices in section 6 are newer. Keep these as pos
 | AI behind a finance team | A deck goes in and comes out as an investor teaser in minutes | Screen clips of the workflow |
 
 ### The three-step outreach (14 December)
+
 1. **Warm up for two weeks:** follow, turn on post alerts, leave two or three real comments. No pitch.
 2. **Connect** with a short note about their work.
 3. **Offer, then ask:** owners get a look at their lender matches or the checklist; lenders are asked what they fund.
@@ -156,6 +170,7 @@ A signal (a raise, a new project, a new finance lead, a grant) means reach out w
 **First segment (proposed):** solar and storage owners at the front, data centers through partners, resilience by invitation. A possible early hook is the solar tax credit deadline at the end of 2027 (check the rule before using it).
 
 ## 6. The four voices
+
 | Account | Main message | Topics to post about | How often |
 | --- | --- | --- | --- |
 | Hemanth, the practitioner and builder (agreed) | Getting projects ready for money | What lenders check first, what a new rule does to a real project, lessons from building Zero Circle | Up to 2 posts and 3 to 5 comments a week |
@@ -164,6 +179,7 @@ A signal (a raise, a new project, a new finance lead, a grant) means reach out w
 | Zero Circle page, the proof | Showing the work | Readiness checklist, deal stories we may tell, partner stories, events | Up to 2 posts a week |
 
 **Kerry and Andrew post only where their subjects and ours overlap, and it must help them too** (our guess until asked).
+
 | Voice | Overlap | What they get | Leave out |
 | --- | --- | --- | --- |
 | Kerry | Data centers and towns, who pays for the grid | Real project examples for Kerry's policy points | Air quality and Great Lakes unless a project is involved |
@@ -172,6 +188,7 @@ A signal (a raise, a new project, a new finance lead, a grant) means reach out w
 Neither has been asked. Hemanth asks them before we plan their posts.
 
 **What each one posts today (examples, 31 December)**
+
 | Account | What | Link |
 | --- | --- | --- |
 | Hemanth | new permitting law | https://www.linkedin.com/posts/hsetty_projectfinance-cleanenergy-permitting-share-7537146183606210560-8P1C/ |
@@ -195,6 +212,7 @@ Neither has been asked. Hemanth asks them before we plan their posts.
 **The rule.** Add a voice only if all three are true: (1) posts on our themes, (2) posted in the last 30 days, (3) our ICP shows up in the comments of a recent post. Extra weight if Hemanth saved them or is connected to them. Grades: **Core** = all three clearly. **Reach** = 1 and 2, ICP only partly. **Watch** = little ICP. Drop anyone who brings no owner, lender or partner in a month.
 
 **Tested on 30 December (one post each, so weak evidence).**
+
 | Name | Themes | Who commented | Grade | Link |
 | --- | --- | --- | --- | --- |
 | Bert Hunter, Connecticut Green Bank | Ready for money | Affordable housing and impact finance, utilities | Core | linkedin.com/in/bert-hunter-633000b |
@@ -208,6 +226,7 @@ Neither has been asked. Hemanth asks them before we plan their posts.
 
 ### Named authors from Hemanth's Notion (all 5,083 saves read, 31 December)
 2,060 authors in all. These have 3 or more saves since June 2026 and at least 2 on our themes (keyword match on opening lines). 
+
 | Author | Saves since June (all) | Themes | What to do | Link |
 | --- | --- | --- | --- | --- |
 | Jigar Shah | 19 (38) | Grid, batteries | Influencer. Comment weekly | linkedin.com/in/ACoAAAAD8mgBX9DSuK0K_owmhcxNpUgfn5JTXLw |
@@ -235,6 +254,7 @@ Neither has been asked. Hemanth asks them before we plan their posts.
 **So what:** Hemanth saves mainly commentators and investors' news, not customers. The saved list tells us **what to talk about**; the ICP has to come from the target list and LinkedIn searches.
 
 ### ICP leads from LinkedIn searches (31 December, Devanshi's account, US, not yet checked)
+
 | Name | What the profile shows | Possible group | Connection | Link |
 | --- | --- | --- | --- | --- |
 | Christopher Ihler | CEO, Archetype Energy | Developer (already a target) | 2nd | linkedin.com/in/cihler |
@@ -245,6 +265,7 @@ Neither has been asked. Hemanth asks them before we plan their posts.
 Devanshi's first-degree "solar" connections are mostly researchers and people in India, so they are not a source of US customers.
 
 ### Podcast hosts to warm up (comment before pitching)
+
 | Show | Host | Connected? | Use |
 | --- | --- | --- | --- |
 | Energy Empire | Jigar Shah, Jamie Nolan | Yes | Comment on episodes about bills and the grid first, then pitch |
@@ -256,6 +277,7 @@ Devanshi's first-degree "solar" connections are mostly researchers and people in
 | SunCast | Nico Johnson | No | Solar owners and installers listen, so close to our customers |
 
 ### Events to post around
+
 | When | What | Fit | LinkedIn use |
 | --- | --- | --- | --- |
 | 8 Jan 2027 | Speaker abstracts close: Intersolar & Energy Storage Midwest (14 to 16 June, Rosemont, IL) | Medium | Decide whether Hemanth submits. The "Financing" track fits |
@@ -274,6 +296,7 @@ This section is internal. Client, bank and deal names here are not for publishin
 These need the right role. They do not need to post. Roles were read on LinkedIn on **14 December 2026** unless noted, so check again before writing. "Warm" means Hemanth has a way in.
 
 ### Lenders and capital
+
 | Priority | Name | Role | Why they fit | Warm or cold | First move | Link |
 | --- | --- | --- | --- | --- | --- | --- |
 | A | Hana Freymiller | SVP, Director of Energy Project Finance, Climate First Bank and OneEthos (St. Petersburg, FL) | Climate First Bank is the lender on the NorthShore deal (term sheet for about 200 Dollar General stores). Hana runs energy project finance, so Hana is the face of Zero Circle's first close. That headline lists commercial solar, storage, geothermal and EV charging: the same project types Zero Circle brings. | Warm (Hemanth knows Hana) | Hemanth leads. Ask her for the bank quote and to co-host the first-close webinar | linkedin.com/in/hana-freymiller-0a447811 |
@@ -292,6 +315,7 @@ These need the right role. They do not need to post. Roles were read on LinkedIn
 | B | Eric Paul | SVP of Origination, Nautilus Solar Energy (acquiring solar assets) | Nautilus buys solar projects. Useful when an owner wants to sell the project instead of borrowing. | Cold | Follow. Bring in when a project needs equity or a buyer | linkedin.com/in/ericjpaul |
 
 **Saved searches to run:**
+
 - Tier 1 needs more private credit names Search: Private credit funds lending to distributed solar
 - More lenders like Climate First Search: Climate-focused community banks and CDFIs
 - Main persona. Filter: United States, 11 to 50 employees Search: CEOs and CFOs of small US C&I and community solar developers
@@ -299,6 +323,7 @@ These need the right role. They do not need to post. Roles were read on LinkedIn
 - Resilience owners are often counties Search: County administrators and resilience officers in Virginia and Florida
 
 ### Project owners and developers
+
 | Priority | Name | Role | Why they fit | First move | Link |
 | --- | --- | --- | --- | --- | --- |
 | A | Christopher Ihler | CEO, Archetype Energy: 'developer platform for middle-market energy transition assets' (Denver) | Middle-market energy assets are Zero Circle's sweet spot: too small for big infrastructure funds, too complex for a local bank. | Engage, then offer a free investor match list | linkedin.com/in/cihler |
@@ -311,6 +336,7 @@ These need the right role. They do not need to post. Roles were read on LinkedIn
 | B | Abdallah Yacoubi | Founder, Raynora Solar (designs solar leases, IRR/NPV modelling) | Builds lease structures and financial models, so they care about IRR and lender readiness, which is what EnergyROI scores. | Follow and engage | linkedin.com/in/taw7eed |
 
 ### Resilience
+
 | Priority | Name | Role | Why they fit | First move | Link |
 | --- | --- | --- | --- | --- | --- |
 | A | Daniel Medina | Program Manager, City of Alexandria's Flood Action program (Alexandria, VA) | Runs a multi-year city flood programme in Virginia, the same state as the RISE pilot. Cities like this need financing for flood projects, not just grants. | Engage, then share the RISE pilot story | linkedin.com/in/danielemedina |
@@ -321,6 +347,7 @@ These need the right role. They do not need to post. Roles were read on LinkedIn
 Cross-check of activity on 30 December: Bert Hunter posted within 2 weeks, Prad Nadakuduty 3 weeks, Hana Freymiller 2 months, Ken Edens 4 months, Greg Weisman 8 months, Christopher Ihler and Jon Abe years, Kelsey Clair a year.
 
 ### Amplifiers
+
 | Name | Why | How to use | Link |
 | --- | --- | --- | --- |
 | Kerry C. Duggan | Hemanth already reposts Kerry. Big policy and data-center audience, and Michigan is where Zero Circle has a partner. | Invite to a webinar or a joint post | linkedin.com/in/duggankc |
@@ -329,6 +356,7 @@ Cross-check of activity on 30 December: Bert Hunter posted within 2 weeks, Prad 
 | Daniel Perry | Hemanth's co-founder at Asurefy. A partner story for the 'powered by Zero Circle' page. | Partner stories page and cross-posting | linkedin.com/in/danielrossperry |
 
 ### Pages to follow
+
 - **Capital partner (credit):** Climate First Bank (linkedin.com/company/climate-first-bank); OneEthos (linkedin.com/company/oneethos); Amalgamated Bank (linkedin.com/company/amalgamated-bank); Beneficial State Bank (linkedin.com/company/beneficial-state-bank); Sunwealth (linkedin.com/company/sunwealth); Connecticut Green Bank (linkedin.com/company/ctgreenbank); NY Green Bank (linkedin.com/company/ny-green-bank); Michigan Saves (linkedin.com/company/michigan-saves)
 - **Capital partner (equity and strategic):** Generate Capital (linkedin.com/company/generatecapital); Nautilus Solar Energy (linkedin.com/company/nautilus-solar-energy-llc); PGIM (linkedin.com/company/pgim)
 - **Project owners:** Archetype Energy (linkedin.com/company/archetype-energy); SolSource Solutions (linkedin.com/company/solsource-solutions); Solaris Energy (B Corp) (linkedin.com/company/build-solaris-energy)
@@ -341,6 +369,7 @@ Competitor pages are for our own watching only: Plural, Ezra, Crux, Odyssey Ener
 **Purpose.** An internal note to Hemanth that makes taking part easy: what to comment on, who to connect with, what to say. It is not a customer newsletter.
 
 ### Steps, every Monday
+
 1. **Collect (past 7 days):** new saved posts (Hemanth's Notion "Linkedmash" list, or a fresh export), Hemanth's own comments, posts by the people and pages in sections 7 and 8, and a search for each theme.
 2. **Filter:** on a theme, recent, and our ICP in the comments or the author is ICP. Open the comments and read who they are.
 3. **Pick up to 5 posts to comment on.** Core first, then Reach. Fewer good ones beat five weak ones. Mix at least two themes.
@@ -351,6 +380,7 @@ Competitor pages are for our own watching only: Plural, Ezra, Crux, Odyssey Ener
 
 ### What goes in it, in this order
 Heading, the same every week: **LinkedIn engagement opportunities this week**. Under it: for Hemanth, the week's date, about 15 minutes.
+
 1. **This week:** one line on the live conversation and why it matters.
 2. **Comment on these:** theme, post title, author with link, date, reactions and comments, two-line overview, why Hemanth, action, who comments, suggested comment, link to the post.
 3. **Connect with these people:** name, role, why, note under 200 characters, profile link.
@@ -363,12 +393,14 @@ Heading, the same every week: **LinkedIn engagement opportunities this week**. U
 Do not add "People to follow" or "What this issue covers".
 
 ### How to write a suggested comment
+
 - Two or three sentences in Hemanth's voice.
 - Add something: a lender's-side fact, a real obstacle, or one honest question.
 - No pitch, no link, no "great post".
 - Example: "Batteries at customer sites are part of this. A lender can count bill savings easily. Grid payments are harder. What would make that income steady enough to lend against?"
 
 ### How to write a connection note
+
 - Under 200 characters. Name the thing they did. Say what we do in one line. Ask for nothing big.
 - Example: "Prad, your post on financing home batteries was useful. I work on getting solar and storage projects ready for capital. Glad to connect."
 - Lenders are asked what they look for. Owners are offered a look at readiness. Partners are asked about customers who cannot finance.
@@ -377,6 +409,7 @@ Do not add "People to follow" or "What this issue covers".
 If the project files are to hand, the builder is linkedin-strategy-30dec/weekly-report/newsletter.py. Zero Circle look: navy #193982 and #102c59, lime #c8f04b (never lime text on white), cream #f4eedf, ink #171d1a, muted #445064, rules #d0d8e2. Headings in Instrument Sans, text in Poppins. Logo at the top, one ink drawing, numbered posts, comment text in a soft box. A4 PDF with every name and post clickable. Check every page.
 
 ## 10. Posting plan and rhythm
+
 | Series | Who | How often |
 | --- | --- | --- |
 | Ready or not: one thing a lender checks | Hemanth | Weekly |
@@ -400,6 +433,7 @@ If the project files are to hand, the builder is linkedin-strategy-30dec/weekly-
 **Measure.** Comments from lenders and owners, connection notes accepted, conversations and project files that started on LinkedIn.
 
 ## 11. Check before handing over
+
 - Every link opens the right person or post.
 - Roles, dates, reaction counts and figures match the source.
 - Each comment adds something and could not be pasted under any other post.
@@ -411,6 +445,7 @@ If the project files are to hand, the builder is linkedin-strategy-30dec/weekly-
 At month end: update grades, add tested names, remove quiet ones, note which comments and notes led to a conversation, and update the ICP if Hemanth's focus or the message changed. Change the version and date at the top.
 
 ## 13. Still open
+
 - The Drive document with ICPs and people to reach is not in this file yet. Add it to sections 4, 5 and 8.
 - Themes, the four voices other than Hemanth's, and the first segment are proposals.
 - Whether Kerry and Andrew will take part.

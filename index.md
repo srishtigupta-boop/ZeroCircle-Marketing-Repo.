@@ -9,6 +9,7 @@ Everything in this repo as pages you can read and move between. Use the menu on 
 ## LinkedIn for Hemanth
 
 <div class="cards">
+<a href="overall-strategy.html"><b>Overall LinkedIn strategy</b><span>January 2027 pilot. Four accounts, the story they tell, the weekly brief, how we review it, and the target maps.</span></a>
 <a href="Zero%20Circle%20LinkedIn%20playbook%20with%20ICPs%20%2831%20Dec%29.html"><b>Playbook</b><span>Version 2, 31 December. The rules, themes, ICPs and outreach steps behind the weekly newsletter.</span></a>
 <a href="strategy.html"><b>Strategy</b><span>One story told in four voices, who we want to reach, and how the weeks run.</span></a>
 <a href="radar.html"><b>Weekly radar</b><span>Week of 30 December. Five posts to comment on, connection notes and prospects.</span></a>
